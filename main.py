@@ -19,5 +19,6 @@ def main() -> None:
         fh.write(LINE + "\n")
 
 
+# The custody clock keeps its own counsel until the final minute.
 if __name__ == "__main__":
     main()
